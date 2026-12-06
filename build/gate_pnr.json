@@ -1,0 +1,268 @@
+{
+  "creator": "Next Generation Place and Route (Version nextpnr-0.11.1-146-gff473630)",
+  "modules": {
+    "top": {
+      "settings": {
+        "route": "00000000000000000000000000000001",
+        "router/tmg_ripup": "0 ",
+        "router1/useEstimate": "1 ",
+        "router1/fullCleanupReroute": "1 ",
+        "router1/cleanupReroute": "1 ",
+        "router1/maxIterCnt": "200",
+        "place": "00000000000000000000000000000001",
+        "placer1/startTemp": "1.000000",
+        "placer1/minBelsForGridPick": "64",
+        "placer1/netShareWeight": "0.000000",
+        "placer1/constraintWeight": "10.000000",
+        "placerHeap/cellPlacementTimeout": "8",
+        "placerHeap/noCtrlSet": "0 ",
+        "placerHeap/netShareWeight": "0.000000",
+        "placerHeap/parallelRefine": "0 ",
+        "pack": "00000000000000000000000000000001",
+        "synth": "00000000000000000000000000000001",
+        "placerHeap/timingWeight": "10 ",
+        "placerHeap/criticalityExponent": "2",
+        "placerHeap/beta": "0.900000",
+        "placerHeap/alpha": "0.100000",
+        "seed": "0011000101000001010110010010011001010011010110001001011110010011",
+        "arch.type": " ",
+        "arch.name": "himbaechel",
+        "router": "default",
+        "placer": "heap",
+        "auto_freq": "00000000000000000000000000000000",
+        "timing_driven": "00000000000000000000000000000001",
+        "target_freq": "27000000.000000",
+        "cst.filename": "gate.cst",
+        "packer.partno": "GW2AR-LV18QN88C8/I7",
+        "packer.chipdb": "GW2A-18C",
+        "packer.arch": "himbaechel/gowin"
+      },
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "gate.v:2.1-10.10"
+      },
+      "ports": {
+        "led": {
+          "direction": "output",
+          "bits": [ 9536 ]
+        },
+        "btn2": {
+          "direction": "input",
+          "bits": [ 9535 ]
+        },
+        "btn1": {
+          "direction": "input",
+          "bits": [ 9534 ]
+        }
+      },
+      "cells": {
+        "GSR": {
+          "hide_name": 0,
+          "type": "GSR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X50Y27/GSR"
+          },
+          "port_directions": {
+            "GSRI": "input"
+          },
+          "connections": {
+            "GSRI": [ 9558 ]
+          }
+        },
+        "$PACKER_VCC_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_VCC",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/VCC"
+          },
+          "port_directions": {
+            "V": "output"
+          },
+          "connections": {
+            "V": [ 9558 ]
+          }
+        },
+        "$PACKER_GND_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_GND",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GND"
+          },
+          "port_directions": {
+            "G": "output"
+          },
+          "connections": {
+            "G": [ 9559 ]
+          }
+        },
+        "led_OBUF_O_I_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "0111"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X54Y29/LUT5",
+            "src": "/home/xenir/fpga/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:139.23-140.26",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I1": [ 9539 ],
+            "I0": [ 9542 ],
+            "F": [ 9544 ]
+          }
+        },
+        "led_OBUF_O": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y46/IOBA",
+            "src": "gate.v:5.17-5.20",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 9536 ],
+            "I": [ 9544 ]
+          }
+        },
+        "btn2_IBUF_I_O_IBUF_O": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X55Y29/IOBA",
+            "src": "gate.v:3.17-3.21",
+            "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 9542 ],
+            "I": [ 9534 ]
+          }
+        },
+        "btn2_IBUF_I": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X55Y29/IOBB",
+            "src": "gate.v:4.17-4.21",
+            "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 9539 ],
+            "I": [ 9535 ]
+          }
+        }
+      },
+      "netnames": {
+        "$PACKER_GND": {
+          "hide_name": 1,
+          "bits": [ 9559 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "$PACKER_VCC": {
+          "hide_name": 1,
+          "bits": [ 9558 ] ,
+          "attributes": {
+            "ROUTING": "X50Y27/C4;X50Y27/C4/N201;1;X50Y28/N200;X50Y28/N200/VCC;1;X50Y28/VCC;;1"
+          }
+        },
+        "led": {
+          "hide_name": 0,
+          "bits": [ 9536 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "gate.v:5.17-5.20"
+          }
+        },
+        "led_OBUF_O_I": {
+          "hide_name": 0,
+          "bits": [ 9544 ] ,
+          "attributes": {
+            "ROUTING": "X54Y29/F5;;1;X54Y29/S830;X54Y29/S830/F5;1;X54Y37/W830;X54Y37/W830/S838;1;X46Y37/W800;X46Y37/W800/W838;1;X38Y37/W810;X38Y37/W810/W808;1;X30Y37/W810;X30Y37/W810/W818;1;X22Y37/W810;X22Y37/W810/W818;1;X14Y37/S810;X14Y37/S810/W818;1;X14Y45/W810;X14Y45/W810/S818;1;X6Y45/W820;X6Y45/W820/W818;1;X1Y45/W270;X1Y45/W270/E828;1;X0Y45/S270;X0Y45/S270/W271;1;X0Y46/A0;X0Y46/A0/S271;1"
+          }
+        },
+        "btn2_IBUF_I_O[0]": {
+          "hide_name": 0,
+          "bits": [ 9542 ] ,
+          "attributes": {
+            "ROUTING": "X55Y29/F6;;1;X55Y29/W130;X55Y29/W130/F6;1;X54Y29/A5;X54Y29/A5/W131;1",
+            "src": "/home/xenir/fpga/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn1": {
+          "hide_name": 0,
+          "bits": [ 9534 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "gate.v:3.17-3.21"
+          }
+        },
+        "btn2_IBUF_I_O[1]": {
+          "hide_name": 0,
+          "bits": [ 9539 ] ,
+          "attributes": {
+            "ROUTING": "X55Y29/Q6;;1;X55Y29/EW10;X55Y29/EW10/Q6;1;X54Y29/B5;X54Y29/B5/W111;1",
+            "src": "/home/xenir/fpga/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2": {
+          "hide_name": 0,
+          "bits": [ 9535 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "gate.v:4.17-4.21"
+          }
+        }
+      }
+    }
+  }
+}
